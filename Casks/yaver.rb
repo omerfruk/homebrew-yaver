@@ -1,6 +1,6 @@
 cask "yaver" do
-  version "0.1.1"
-  sha256 "d7dd63590b47df4b172efdc74f031cb6d12abfef7d6685e0770d8d85e00c8856"
+  version "0.1.2"
+  sha256 "b12e49e56f20c16fe46aa13ce542173f236511bf269419cf3ff049470f579f25"
 
   url "https://github.com/omerfruk/yaver/releases/download/v#{version}/Yaver-#{version}.dmg"
   name "Yaver"
